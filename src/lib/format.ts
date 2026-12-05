@@ -1,0 +1,15 @@
+export const flashes: Record<string, string> = {
+  staff: "Staff accounts cannot edit roles or delete people.",
+  confirm: "Confirm before removing this record.",
+  self: "You cannot delete the account you are signed in with.",
+  "last-admin": "Keep at least one active admin account.",
+  description: "Write a role description of at least eight characters.",
+  email: "Enter a valid email.",
+  name: "Enter a name.",
+  sight: "That list is not on the desk.",
+  quote: "Write a short room note before saving.",
+  price: "Enter a price label, such as $0.",
+  slug: "Use a slug made of letters, numbers, and hyphens.",
+  post: "The title, excerpt, and body each need a few words.",
+  password: "The current password does not match.",
+};

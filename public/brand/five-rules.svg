@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 80" role="img" aria-label="Five ruled lines">
+  <rect width="160" height="80" fill="#f7fbff"/>
+  <g fill="none" stroke="#2f5f93" stroke-width="3">
+    <path d="M12 14h136"/>
+    <path d="M12 28h136"/>
+    <path d="M12 42h136"/>
+    <path d="M12 56h136"/>
+    <path d="M12 70h136"/>
+  </g>
+</svg>
