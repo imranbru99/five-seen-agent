@@ -4,6 +4,19 @@ Five Seen is a private daylight desk with one prompt: name five things you can s
 
 The paper is daylight white. The mark is five ruled lines, with a dark and light theme.
 
+Website: https://imrandev.bd
+
+## Features
+
+- **One prompt.** The form asks only: Name five things you can see right now.
+- **Five ruled lines.** Daylight white paper, blue rules, and a dark theme that keeps the same five lines.
+- **FIVE_SEEN.** Files “Five things are written.” when every line has words.
+- **An open line.** If any line is blank, the job files “A line is still open.”
+- **seenEnabled.** Admins can turn filing off. The words stay. The sentence waits.
+- **CSV.** Download your lists, or, with permission, every list on the install.
+- **Roles.** ADMIN, STAFF, and USER. Staff cannot edit roles or delete people.
+- **Care screen.** A list that names ending your life is not stored. The next screen shows three lines only.
+
 ## Stack
 
 Next.js 15 App Router, TypeScript, Tailwind CSS, ESLint, Prisma with SQLite at `prisma/dev.db`, bcryptjs passwords, and an HS256 JWT in an httpOnly cookie. Middleware protects the desk, the admin, and the CSV route. Roles are ADMIN, STAFF, and USER. Staff cannot edit roles or delete users; those server actions check the role directly.
